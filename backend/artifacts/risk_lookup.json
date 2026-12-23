@@ -1,0 +1,30 @@
+{
+  "lookup": {
+    "0|BOYOLALI": "Sedang",
+    "0|KARANGANYAR": "Rendah",
+    "0|KLATEN": "Sedang",
+    "0|SRAGEN": "Sedang",
+    "0|SUKOHARJO": "Rendah",
+    "0|SURAKARTA": "Tinggi",
+    "0|WONOGIRI": "Rendah",
+    "1|BOYOLALI": "Sedang",
+    "1|KARANGANYAR": "Rendah",
+    "1|KLATEN": "Tinggi",
+    "1|SRAGEN": "Sedang",
+    "1|SUKOHARJO": "Rendah",
+    "1|SURAKARTA": "Sedang",
+    "1|WONOGIRI": "Rendah",
+    "2|BOYOLALI": "Tinggi",
+    "2|KARANGANYAR": "Tinggi",
+    "2|KLATEN": "Tinggi",
+    "2|SRAGEN": "Tinggi",
+    "2|SUKOHARJO": "Rendah",
+    "2|SURAKARTA": "Tinggi",
+    "2|WONOGIRI": "Sedang"
+  },
+  "fallback": {
+    "0": "Rendah",
+    "1": "Sedang",
+    "2": "Tinggi"
+  }
+}

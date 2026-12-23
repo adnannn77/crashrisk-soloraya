@@ -1,0 +1,4 @@
+cluster,jumlah_kombinasi,total_kejadian,rata2_kejadian,bulan_dominan,polres_dominan,tipe_kejadian_dominan,label_risiko
+0,475,1839,3.87,"[9, 7, 8]","['SRAGEN', 'SURAKARTA', 'KARANGANYAR']","['Tabrakan depan - belakang', 'Tabrakan depan - depan', 'Kendaraan Out of Control keluar ke kiri jalan']",Rendah
+1,459,1836,4.0,"[11, 1, 12]","['SRAGEN', 'SURAKARTA', 'KARANGANYAR']","['Tabrakan depan - depan', 'Tabrakan depan - belakang', 'Kendaraan Out of Control keluar ke kiri jalan']",Sedang
+2,541,3208,5.93,"[5, 3, 4]","['SRAGEN', 'KARANGANYAR', 'SURAKARTA']","['Tabrakan depan - belakang', 'Tabrakan depan - depan', 'Kendaraan Out of Control keluar ke kiri jalan']",Tinggi

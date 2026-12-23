@@ -1,0 +1,5 @@
+skenario,silhouette,cramers_v_polres,cramers_v_bulan,cramers_v_tipe,ARI_vs_asli
+Tanpa polres,0.292,0.054,1.0,0.145,0.456
+Polres bobot 1 (asli),0.211,0.064,1.0,0.136,1.0
+Polres bobot 2,0.171,0.708,0.631,0.196,0.314
+Polres bobot 3,0.27,1.0,0.051,0.252,-0.0
